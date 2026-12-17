@@ -42,10 +42,10 @@ func test_singleton_and_classes_registered() -> void:
 	for cls_name in ["Obfuscation", "ObfuscationClaim", "ObfuscationScan", "ObfuscationKey"]:
 		assert_true(ClassDB.class_exists(cls_name), "Class %s should exist in ClassDB" % cls_name)
 
-	assert_eq(ClassDB.get_parent_class("Obfuscation"), "Object")
-	assert_eq(ClassDB.get_parent_class("ObfuscationClaim"), "Resource")
-	assert_eq(ClassDB.get_parent_class("ObfuscationScan"), "Resource")
-	assert_eq(ClassDB.get_parent_class("ObfuscationKey"), "Resource")
+	assert_eq(String(ClassDB.get_parent_class("Obfuscation")), "Object")
+	assert_eq(String(ClassDB.get_parent_class("ObfuscationClaim")), "Resource")
+	assert_eq(String(ClassDB.get_parent_class("ObfuscationScan")), "Resource")
+	assert_eq(String(ClassDB.get_parent_class("ObfuscationKey")), "Resource")
 
 
 func test_mark_kind_enum_constants() -> void:
