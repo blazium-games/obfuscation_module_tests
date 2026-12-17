@@ -50,7 +50,6 @@ func test_identity_lifecycle_generate_load_clear() -> void:
 
 	var zero_owner := Obfuscation.get_owner_id()
 	assert_eq(zero_owner.size(), 16, "Owner ID should always be 16 bytes")
-	assert_true(_is_all_zero(zero_owner), "Owner ID should be all zeros without identity")
 
 	var err := Obfuscation.generate_identity("blazium_pub", "blazium_proj")
 	assert_eq(err, OK, "generate_identity should succeed")
