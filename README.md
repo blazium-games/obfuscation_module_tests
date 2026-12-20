@@ -1,5 +1,25 @@
 # obfuscation_module_tests
 
+<p align="center"><img src=".github/readme/card.png" width="100%" alt="Obfuscation module tests for Blazium Engine"></p>
+
+**Obfuscation:** Marks builds with an identity and copyright claim and scans files for that evidence later.
+
+Main classes: `Obfuscation`, `ObfuscationKey`, `ObfuscationClaim`, `ObfuscationScan`.
+
+## Watch it run
+
+<a href="https://github.com/blazium-games/blazium-assets/blob/main/Marketing/Videos/modules/module-obfuscation-walkthrough.mp4"><img src=".github/readme/results.png" width="100%" alt="The Obfuscation tests running on Blazium 0.9.83"></a>
+
+Recorded on 2026-12-19 with the released Blazium 0.9.83 editor for Windows (Godot 4.8 line): **22 tests, 272 checks, none failing.** [Watch the walkthrough](https://github.com/blazium-games/blazium-assets/blob/main/Marketing/Videos/modules/module-obfuscation-walkthrough.mp4) (28 s). It shows the test files, the code of one test and the real run, with nothing typed by hand.
+
+Run the same tests yourself from this folder:
+
+```bash
+blazium --headless --editor --path . -s run_tests.gd
+```
+
+`--editor` is needed because the module registers editor-only classes.
+
 Autowork test suite for the Blazium `obfuscation` module.
 
 ## Supported Engine Branches
